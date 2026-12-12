@@ -47,7 +47,8 @@ jobs:
           while read -r run; do
             gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$run/jobs" --jq '.jobs[] | select(.status == "completed") | .id' > jobs.txt
             while read -r job; do
-              gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$job/logs" > "audit-logs/$job.txt"
+              # Keep ANSI-formatted logs in temporary files only. Never print them.
+              gh api --allow-escape-sequences "repos/$GITHUB_REPOSITORY/actions/jobs/$job/logs" > "audit-logs/$job.txt"
               test -s "audit-logs/$job.txt"
             done < jobs.txt
           done < runs.txt
