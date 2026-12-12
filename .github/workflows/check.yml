@@ -13,3 +13,43 @@ jobs:
           python3 -m venv .venv && .venv/bin/python -m pip install --only-binary=:all: Pillow==12.2.0
       - run: .venv/bin/python -B -m unittest discover -s tests
       - run: node --check adapter/google_nb3.mjs && python3 -B release.py --check
+  secrets-scan:
+    runs-on: ubuntu-24.04
+    needs: checks
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify Gitleaks and scan source and history
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -o scanner.tar.gz https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz
+          echo '551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  scanner.tar.gz' | sha256sum -c -
+          tar -xzf scanner.tar.gz gitleaks
+          ./gitleaks dir --redact "$GITHUB_WORKSPACE"
+          ./gitleaks git --log-opts="--all" --redact "$GITHUB_WORKSPACE"
+      - name: Check completed logs before changing visibility
+        if: github.event_name == 'push' && github.event.repository.private && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir -m 700 audit-logs
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs" --jq '.workflow_runs[].id' > runs.txt
+          while read -r run; do
+            gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$run/jobs" --jq '.jobs[] | select(.status == "completed") | .id' > jobs.txt
+            while read -r job; do
+              gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$job/logs" > "audit-logs/$job.txt"
+              test -s "audit-logs/$job.txt"
+            done < jobs.txt
+          done < runs.txt
+          test -n "$(ls -A audit-logs)"
+          ./gitleaks dir --redact audit-logs

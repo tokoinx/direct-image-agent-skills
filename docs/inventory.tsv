@@ -2,10 +2,10 @@ unit_path	origin	terms (see THIRD_PARTY_NOTICES.md)	changes	SHA256
 direct-motion-poster/DISCLAIMER.md	DISCLAIMER.md	Apache-2.0 / Direct (where licensable)	Direct	c7925d18307f85a4de184be008297ed1992a282793ca348237d570fc87b8ce6e
 direct-motion-poster/GOOGLE_SETUP.md	GOOGLE_SETUP.md	Apache-2.0 / Direct (where licensable)	Direct	6f82e45ea34dc0fac3eecd96bf5affc416427d0f1659f84a7f18628f1efb2662
 direct-motion-poster/LICENSE	LICENSE	Apache-2.0 / Direct (where licensable)	Direct	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
-direct-motion-poster/NOTICE	NOTICE	Apache-2.0 / Direct (where licensable)	Direct	118def5465b6b2ee7480bf209f4786ff5e0373141302594265f208e21129bd19
-direct-motion-poster/SECURITY.md	SECURITY.md	Apache-2.0 / Direct (where licensable)	Direct	27839a2fd42e6cdcab1c17a3d14630d2d0c1f3a09306a33bac0e07fb6a4df6b9
+direct-motion-poster/NOTICE	NOTICE	Apache-2.0 / Direct (where licensable)	Direct	174ebd152be1628f4c1d32d8b12feeaa53da2dea8784cb295ec5fe947fa9d07c
+direct-motion-poster/SECURITY.md	SECURITY.md	Apache-2.0 / Direct (where licensable)	Direct	79b05d4a084d009d611a7b806c7cb03819faac11d2637c501904733c104b4dd0
 direct-motion-poster/SKILL.md	skills/direct-motion-poster/SKILL.md	Apache-2.0 / Direct (where licensable)	Direct	32ab65345c7255a340c26910d401bf0aeb5b98f198634fac36aaea59c0daf0b6
-direct-motion-poster/THIRD_PARTY_NOTICES.md	THIRD_PARTY_NOTICES.md	Apache-2.0 / Direct (where licensable)	Direct	9b0c2a54d6a8ef4de1dfc1b3f8aa9aed65f1f917562043e83401fce6e247b844
+direct-motion-poster/THIRD_PARTY_NOTICES.md	THIRD_PARTY_NOTICES.md	Apache-2.0 / Direct (where licensable)	Direct	34671b1772369476f0767a3557a3bdd05121adb479fd264886f2e76d926a862b
 direct-motion-poster/licenses/25d-poster/LICENSE	licenses/25d-poster/LICENSE	original notices and license texts	unchanged	07505ca52cb1a5224b619ce62efc8ce001c4975dfd2e574d1c403b0a5ad9f8e5
 direct-motion-poster/licenses/25d-poster/NOTICE	licenses/25d-poster/NOTICE	original notices and license texts	unchanged	bbac72240984e394c8913759de81027a57d35a5221b4531a7e48448f31a09f55
 direct-motion-poster/licenses/LICENSE	licenses/LICENSE	original notices and license texts	unchanged	e21e2dc24a21cc3a1d654aeb825b7717541d44a8c265f754ec5c79f70b3e84f9
@@ -27,16 +27,16 @@ direct-motion-poster/scripts/html_notice.mjs	adapter/html_notice.mjs	Apache-2.0 
 direct-motion-poster/scripts/html_notice.py	adapter/html_notice.py	Apache-2.0 / Direct (where licensable)	Direct	4523b2d6769e648eb603c47bff3fc38821f0a21fcfc805e245db91d670513672
 direct-motion-poster/scripts/init_task.py	skills/nano-banana-25d-poster/scripts/init_task.py	MIT	unchanged	63ae8f57c77b36c9bf8b462f2a1957375315b39f189156cd38a4d1e0e3c07d72
 direct-motion-poster/scripts/layers_qa.py	skills/nano-banana-25d-poster/scripts/layers_qa.py	MIT	unchanged	efa7402e663f1efa4f8ef92c7529e34ae9cafae93f9a78a88bcb93bfe5bd7b89
-direct-motion-poster/scripts/licenses.fragment	scripts/licenses.fragment	applicable notices and license texts	compiled and escaped	773611a7958deb976409b39ef609f86766a80256fc8fce47759d8ddb52331cb6
+direct-motion-poster/scripts/licenses.fragment	scripts/licenses.fragment	applicable notices and license texts	compiled and escaped	e5aac713d500acd4d8d3018f63c624975c2b6d0b3594771a247903713f0bc569
 direct-motion-poster/scripts/nb3_generate.py	skills/nano-banana-25d-poster/scripts/nb3_generate.py	MIT	modified	e7e7024638b8c7d7613c7d9e5910a3cb2f0be439b0b22558494556cc42ce7977
 direct-motion-poster/scripts/render_parallax.py	skills/nano-banana-25d-poster/scripts/render_parallax.py	MIT	modified	d01dba1bc1e470b8973f965c21b9875157bb66a5960acb42a6ceeeb2482b5425
 direct-parallax/DISCLAIMER.md	DISCLAIMER.md	Apache-2.0 / Direct (where licensable)	Direct	c7925d18307f85a4de184be008297ed1992a282793ca348237d570fc87b8ce6e
 direct-parallax/GOOGLE_SETUP.md	GOOGLE_SETUP.md	Apache-2.0 / Direct (where licensable)	Direct	6f82e45ea34dc0fac3eecd96bf5affc416427d0f1659f84a7f18628f1efb2662
 direct-parallax/LICENSE	LICENSE	Apache-2.0 / Direct (where licensable)	Direct	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
-direct-parallax/NOTICE	NOTICE	Apache-2.0 / Direct (where licensable)	Direct	118def5465b6b2ee7480bf209f4786ff5e0373141302594265f208e21129bd19
-direct-parallax/SECURITY.md	SECURITY.md	Apache-2.0 / Direct (where licensable)	Direct	27839a2fd42e6cdcab1c17a3d14630d2d0c1f3a09306a33bac0e07fb6a4df6b9
+direct-parallax/NOTICE	NOTICE	Apache-2.0 / Direct (where licensable)	Direct	174ebd152be1628f4c1d32d8b12feeaa53da2dea8784cb295ec5fe947fa9d07c
+direct-parallax/SECURITY.md	SECURITY.md	Apache-2.0 / Direct (where licensable)	Direct	79b05d4a084d009d611a7b806c7cb03819faac11d2637c501904733c104b4dd0
 direct-parallax/SKILL.md	skills/direct-parallax/SKILL.md	Apache-2.0 / Direct (where licensable)	Direct	59a4215fc924ae1161ceb5dc26f6d2bf2f5c918b0b7e1dadf8cd23c89de6f14c
-direct-parallax/THIRD_PARTY_NOTICES.md	THIRD_PARTY_NOTICES.md	Apache-2.0 / Direct (where licensable)	Direct	9b0c2a54d6a8ef4de1dfc1b3f8aa9aed65f1f917562043e83401fce6e247b844
+direct-parallax/THIRD_PARTY_NOTICES.md	THIRD_PARTY_NOTICES.md	Apache-2.0 / Direct (where licensable)	Direct	34671b1772369476f0767a3557a3bdd05121adb479fd264886f2e76d926a862b
 direct-parallax/licenses/25d-poster/LICENSE	licenses/25d-poster/LICENSE	original notices and license texts	unchanged	07505ca52cb1a5224b619ce62efc8ce001c4975dfd2e574d1c403b0a5ad9f8e5
 direct-parallax/licenses/25d-poster/NOTICE	licenses/25d-poster/NOTICE	original notices and license texts	unchanged	bbac72240984e394c8913759de81027a57d35a5221b4531a7e48448f31a09f55
 direct-parallax/licenses/LICENSE	licenses/LICENSE	original notices and license texts	unchanged	e21e2dc24a21cc3a1d654aeb825b7717541d44a8c265f754ec5c79f70b3e84f9
@@ -55,7 +55,7 @@ direct-parallax/scripts/google_nb3.py	adapter/google_nb3.py	Apache-2.0 / Direct 
 direct-parallax/scripts/html_notice.mjs	adapter/html_notice.mjs	Apache-2.0 / Direct (where licensable)	Direct	dce8c49e71c29cb028de2ac119ceb4d3dbe4cf123504f7abb50afedb0e0390e1
 direct-parallax/scripts/html_notice.py	adapter/html_notice.py	Apache-2.0 / Direct (where licensable)	Direct	4523b2d6769e648eb603c47bff3fc38821f0a21fcfc805e245db91d670513672
 direct-parallax/scripts/layer_pipeline.mjs	skills/nano-banana-parallax/scripts/layer_pipeline.mjs	Apache-2.0	modified	bd2b5b7b95f70f5af9f8335c5fcadc83e700d36bdc30cefc24c4746b3819bc2d
-direct-parallax/scripts/licenses.fragment	scripts/licenses.fragment	applicable notices and license texts	compiled and escaped	6e15abafc7c616f8575ee613c38fb07041201e43dc29ff64105a6e602601ae9f
+direct-parallax/scripts/licenses.fragment	scripts/licenses.fragment	applicable notices and license texts	compiled and escaped	8c5451fe2e509fef666c7ea3f6f95e2a1c2890f729d5c093d2ac8ce11f86e421
 direct-parallax/scripts/package-lock.json	skills/nano-banana-parallax/scripts/package-lock.json	Apache-2.0	modified	e6f45c26c41c43df8238f4c3d3ab63264e54f87111a228a451bf9fe93f5cdfa5
 direct-parallax/scripts/package.json	skills/nano-banana-parallax/scripts/package.json	Apache-2.0	modified	7a2c272beda9da9d23f680fd1863633d1d352a3f357b875d339a1b1c2d526c70
 direct-parallax/scripts/qa_capture.mjs	skills/nano-banana-parallax/scripts/qa_capture.mjs	Apache-2.0	unchanged	0c970ecb012fe1fed848acd726d7f274237d2aee38e962ec6d643097535bda29
@@ -63,10 +63,10 @@ direct-parallax/scripts/site.py	adapter/site.py	Apache-2.0 / Direct (where licen
 direct-product-images/DISCLAIMER.md	DISCLAIMER.md	Apache-2.0 / Direct (where licensable)	Direct	c7925d18307f85a4de184be008297ed1992a282793ca348237d570fc87b8ce6e
 direct-product-images/GOOGLE_SETUP.md	GOOGLE_SETUP.md	Apache-2.0 / Direct (where licensable)	Direct	6f82e45ea34dc0fac3eecd96bf5affc416427d0f1659f84a7f18628f1efb2662
 direct-product-images/LICENSE	LICENSE	Apache-2.0 / Direct (where licensable)	Direct	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
-direct-product-images/NOTICE	NOTICE	Apache-2.0 / Direct (where licensable)	Direct	118def5465b6b2ee7480bf209f4786ff5e0373141302594265f208e21129bd19
-direct-product-images/SECURITY.md	SECURITY.md	Apache-2.0 / Direct (where licensable)	Direct	27839a2fd42e6cdcab1c17a3d14630d2d0c1f3a09306a33bac0e07fb6a4df6b9
+direct-product-images/NOTICE	NOTICE	Apache-2.0 / Direct (where licensable)	Direct	174ebd152be1628f4c1d32d8b12feeaa53da2dea8784cb295ec5fe947fa9d07c
+direct-product-images/SECURITY.md	SECURITY.md	Apache-2.0 / Direct (where licensable)	Direct	79b05d4a084d009d611a7b806c7cb03819faac11d2637c501904733c104b4dd0
 direct-product-images/SKILL.md	skills/direct-product-images/SKILL.md	Apache-2.0 / Direct (where licensable)	Direct	9176741c70d599a618a842453500c1ea81aa6422f45d43d589ced6b15de0dff9
-direct-product-images/THIRD_PARTY_NOTICES.md	THIRD_PARTY_NOTICES.md	Apache-2.0 / Direct (where licensable)	Direct	9b0c2a54d6a8ef4de1dfc1b3f8aa9aed65f1f917562043e83401fce6e247b844
+direct-product-images/THIRD_PARTY_NOTICES.md	THIRD_PARTY_NOTICES.md	Apache-2.0 / Direct (where licensable)	Direct	34671b1772369476f0767a3557a3bdd05121adb479fd264886f2e76d926a862b
 direct-product-images/licenses/25d-poster/LICENSE	licenses/25d-poster/LICENSE	original notices and license texts	unchanged	07505ca52cb1a5224b619ce62efc8ce001c4975dfd2e574d1c403b0a5ad9f8e5
 direct-product-images/licenses/25d-poster/NOTICE	licenses/25d-poster/NOTICE	original notices and license texts	unchanged	bbac72240984e394c8913759de81027a57d35a5221b4531a7e48448f31a09f55
 direct-product-images/licenses/LICENSE	licenses/LICENSE	original notices and license texts	unchanged	e21e2dc24a21cc3a1d654aeb825b7717541d44a8c265f754ec5c79f70b3e84f9
@@ -86,7 +86,7 @@ direct-product-images/scripts/google_nb3.mjs	adapter/google_nb3.mjs	Apache-2.0 /
 direct-product-images/scripts/google_nb3.py	adapter/google_nb3.py	Apache-2.0 / Direct (where licensable)	Direct	4376da45c1c10f471a6f401ab45c3fc4c1768eb2317f5e7f9c5c611be49c8b87
 direct-product-images/scripts/html_notice.mjs	adapter/html_notice.mjs	Apache-2.0 / Direct (where licensable)	Direct	dce8c49e71c29cb028de2ac119ceb4d3dbe4cf123504f7abb50afedb0e0390e1
 direct-product-images/scripts/html_notice.py	adapter/html_notice.py	Apache-2.0 / Direct (where licensable)	Direct	4523b2d6769e648eb603c47bff3fc38821f0a21fcfc805e245db91d670513672
-direct-product-images/scripts/licenses.fragment	scripts/licenses.fragment	applicable notices and license texts	compiled and escaped	3c1808907a9ebd8f9c65098c3f03ef590632f125ebc20b0545acd1145391350f
+direct-product-images/scripts/licenses.fragment	scripts/licenses.fragment	applicable notices and license texts	compiled and escaped	d2361d5fdfeed1e7cfce81cc27c006e1040b0edc3e2905caae922347038995a9
 direct-product-images/scripts/nb3.py	skills/nano-banana-ecom-layers/scripts/nb3.py	Apache-2.0	modified	8a3f0116f2e653602e8973570e5d4bc327cb36a910dcc9f41081f42fe3530181
 direct-product-images/scripts/package-lock.json	skills/nano-banana-relighting/scripts/package-lock.json	Apache-2.0	modified	d0feea87d05340e7b70328e6619e1125d8e9b8bdf31691296d5281292d742487
 direct-product-images/scripts/package.json	skills/nano-banana-ecom-layers/scripts/package.json	Apache-2.0	modified	71ec2a36292df552696aff6bd4e7cc557763361385c4dcdf130968d1ab67ebc9
@@ -94,10 +94,10 @@ direct-product-images/scripts/render.mjs	skills/nano-banana-ecom-layers/scripts/
 direct-relighting/DISCLAIMER.md	DISCLAIMER.md	Apache-2.0 / Direct (where licensable)	Direct	c7925d18307f85a4de184be008297ed1992a282793ca348237d570fc87b8ce6e
 direct-relighting/GOOGLE_SETUP.md	GOOGLE_SETUP.md	Apache-2.0 / Direct (where licensable)	Direct	6f82e45ea34dc0fac3eecd96bf5affc416427d0f1659f84a7f18628f1efb2662
 direct-relighting/LICENSE	LICENSE	Apache-2.0 / Direct (where licensable)	Direct	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
-direct-relighting/NOTICE	NOTICE	Apache-2.0 / Direct (where licensable)	Direct	118def5465b6b2ee7480bf209f4786ff5e0373141302594265f208e21129bd19
-direct-relighting/SECURITY.md	SECURITY.md	Apache-2.0 / Direct (where licensable)	Direct	27839a2fd42e6cdcab1c17a3d14630d2d0c1f3a09306a33bac0e07fb6a4df6b9
+direct-relighting/NOTICE	NOTICE	Apache-2.0 / Direct (where licensable)	Direct	174ebd152be1628f4c1d32d8b12feeaa53da2dea8784cb295ec5fe947fa9d07c
+direct-relighting/SECURITY.md	SECURITY.md	Apache-2.0 / Direct (where licensable)	Direct	79b05d4a084d009d611a7b806c7cb03819faac11d2637c501904733c104b4dd0
 direct-relighting/SKILL.md	skills/direct-relighting/SKILL.md	Apache-2.0 / Direct (where licensable)	Direct	5a6e84dc995ac45550f340ab48ab7cf3e9ff4c9e3d54947ec36a0c3651694839
-direct-relighting/THIRD_PARTY_NOTICES.md	THIRD_PARTY_NOTICES.md	Apache-2.0 / Direct (where licensable)	Direct	9b0c2a54d6a8ef4de1dfc1b3f8aa9aed65f1f917562043e83401fce6e247b844
+direct-relighting/THIRD_PARTY_NOTICES.md	THIRD_PARTY_NOTICES.md	Apache-2.0 / Direct (where licensable)	Direct	34671b1772369476f0767a3557a3bdd05121adb479fd264886f2e76d926a862b
 direct-relighting/assets/viewer.html	skills/nano-banana-relighting/assets/viewer.html	Apache-2.0	modified	a0a0837d8413a7060a32d7e227f729e3d50b1ffa18498fc9f7c5df2e77bb9ccd
 direct-relighting/licenses/25d-poster/LICENSE	licenses/25d-poster/LICENSE	original notices and license texts	unchanged	07505ca52cb1a5224b619ce62efc8ce001c4975dfd2e574d1c403b0a5ad9f8e5
 direct-relighting/licenses/25d-poster/NOTICE	licenses/25d-poster/NOTICE	original notices and license texts	unchanged	bbac72240984e394c8913759de81027a57d35a5221b4531a7e48448f31a09f55
@@ -118,7 +118,7 @@ direct-relighting/scripts/google_nb3.mjs	adapter/google_nb3.mjs	Apache-2.0 / Dir
 direct-relighting/scripts/google_nb3.py	adapter/google_nb3.py	Apache-2.0 / Direct (where licensable)	Direct	4376da45c1c10f471a6f401ab45c3fc4c1768eb2317f5e7f9c5c611be49c8b87
 direct-relighting/scripts/html_notice.mjs	adapter/html_notice.mjs	Apache-2.0 / Direct (where licensable)	Direct	dce8c49e71c29cb028de2ac119ceb4d3dbe4cf123504f7abb50afedb0e0390e1
 direct-relighting/scripts/html_notice.py	adapter/html_notice.py	Apache-2.0 / Direct (where licensable)	Direct	4523b2d6769e648eb603c47bff3fc38821f0a21fcfc805e245db91d670513672
-direct-relighting/scripts/licenses.fragment	scripts/licenses.fragment	applicable notices and license texts	compiled and escaped	c1fcfd0bd7061c79e1b55771ae0d70670605a00950a63feb1b5b83617a943912
+direct-relighting/scripts/licenses.fragment	scripts/licenses.fragment	applicable notices and license texts	compiled and escaped	15d4037b3a7c9f3f77ffc18647be745851cac0c84ab2c927ea318df39084c5b7
 direct-relighting/scripts/nb3_generate.py	skills/nano-banana-relighting/scripts/nb3_generate.py	Apache-2.0	modified	e7e7024638b8c7d7613c7d9e5910a3cb2f0be439b0b22558494556cc42ce7977
 direct-relighting/scripts/package-lock.json	skills/nano-banana-relighting/scripts/package-lock.json	Apache-2.0	modified	3f7cab745dd57c44390aaac6ad08a9959dce84192a00176271ffa04ec49b05fd
 direct-relighting/scripts/package.json	skills/nano-banana-relighting/scripts/package.json	Apache-2.0	modified	f53b4d6e4d02f1a757e68ab5b9aa7be8b1f8540c2aae38a59a4caf961a369a79
@@ -127,10 +127,10 @@ direct-relighting/scripts/relight_build.py	skills/nano-banana-relighting/scripts
 direct-web-avatar/DISCLAIMER.md	DISCLAIMER.md	Apache-2.0 / Direct (where licensable)	Direct	c7925d18307f85a4de184be008297ed1992a282793ca348237d570fc87b8ce6e
 direct-web-avatar/GOOGLE_SETUP.md	GOOGLE_SETUP.md	Apache-2.0 / Direct (where licensable)	Direct	6f82e45ea34dc0fac3eecd96bf5affc416427d0f1659f84a7f18628f1efb2662
 direct-web-avatar/LICENSE	LICENSE	Apache-2.0 / Direct (where licensable)	Direct	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
-direct-web-avatar/NOTICE	NOTICE	Apache-2.0 / Direct (where licensable)	Direct	118def5465b6b2ee7480bf209f4786ff5e0373141302594265f208e21129bd19
-direct-web-avatar/SECURITY.md	SECURITY.md	Apache-2.0 / Direct (where licensable)	Direct	27839a2fd42e6cdcab1c17a3d14630d2d0c1f3a09306a33bac0e07fb6a4df6b9
+direct-web-avatar/NOTICE	NOTICE	Apache-2.0 / Direct (where licensable)	Direct	174ebd152be1628f4c1d32d8b12feeaa53da2dea8784cb295ec5fe947fa9d07c
+direct-web-avatar/SECURITY.md	SECURITY.md	Apache-2.0 / Direct (where licensable)	Direct	79b05d4a084d009d611a7b806c7cb03819faac11d2637c501904733c104b4dd0
 direct-web-avatar/SKILL.md	skills/direct-web-avatar/SKILL.md	Apache-2.0 / Direct (where licensable)	Direct	fa5c26e8a9033bcfb257297fdb375bdd23a39187523b7dff26cac3a40626ce3b
-direct-web-avatar/THIRD_PARTY_NOTICES.md	THIRD_PARTY_NOTICES.md	Apache-2.0 / Direct (where licensable)	Direct	9b0c2a54d6a8ef4de1dfc1b3f8aa9aed65f1f917562043e83401fce6e247b844
+direct-web-avatar/THIRD_PARTY_NOTICES.md	THIRD_PARTY_NOTICES.md	Apache-2.0 / Direct (where licensable)	Direct	34671b1772369476f0767a3557a3bdd05121adb479fd264886f2e76d926a862b
 direct-web-avatar/assets/viewer/i18n.js	skills/nano-banana-live2d/assets/viewer/i18n.js	Apache-2.0	modified	321033d6ca751eb8fcb9c00e7141d29fc513c3ddaa1c97d79da9eebcfe6f7cbf
 direct-web-avatar/assets/viewer/runtime.js	skills/nano-banana-live2d/assets/viewer/runtime.js	Apache-2.0	modified	e82d883b5c0eb093fe5f25c4317329bb60fc196f0a791d4ad4b5451eb5afb6ca
 direct-web-avatar/assets/viewer/template.html	skills/nano-banana-live2d/assets/viewer/template.html	Apache-2.0	unchanged	83d092602f258a554d91eaad1c948f8943ce9b311afa7601ab8bd9ab10fd60ba
@@ -157,7 +157,7 @@ direct-web-avatar/scripts/google_nb3.mjs	adapter/google_nb3.mjs	Apache-2.0 / Dir
 direct-web-avatar/scripts/google_nb3.py	adapter/google_nb3.py	Apache-2.0 / Direct (where licensable)	Direct	4376da45c1c10f471a6f401ab45c3fc4c1768eb2317f5e7f9c5c611be49c8b87
 direct-web-avatar/scripts/html_notice.mjs	adapter/html_notice.mjs	Apache-2.0 / Direct (where licensable)	Direct	dce8c49e71c29cb028de2ac119ceb4d3dbe4cf123504f7abb50afedb0e0390e1
 direct-web-avatar/scripts/html_notice.py	adapter/html_notice.py	Apache-2.0 / Direct (where licensable)	Direct	4523b2d6769e648eb603c47bff3fc38821f0a21fcfc805e245db91d670513672
-direct-web-avatar/scripts/licenses.fragment	scripts/licenses.fragment	applicable notices and license texts	compiled and escaped	4505359985f4f08356df959ae4f3d80fafa41600c6f5c8d81f552c2728667f7e
+direct-web-avatar/scripts/licenses.fragment	scripts/licenses.fragment	applicable notices and license texts	compiled and escaped	9ce3e5165441645bc3acee5ff257d8f69195811ea8d69631672926cb5bcc44ed
 direct-web-avatar/scripts/package-lock.json	skills/nano-banana-live2d/scripts/package-lock.json	Apache-2.0	modified	70ead199a11b4df31c2b9187f099c00d563f0a34d9f1020565c5d3a004d09b17
 direct-web-avatar/scripts/package.json	skills/nano-banana-live2d/scripts/package.json	Apache-2.0	modified	f9f34d130ee4c930d93b9a12bdee9db03be48a759bc26376f9db617d45007416
 direct-web-avatar/scripts/qa_capture.mjs	skills/nano-banana-live2d/scripts/qa_capture.mjs	Apache-2.0	modified	a25e077386442ed779c7ffcb94f91fc90f741301e6af8d8f62923a0eda7fac9b

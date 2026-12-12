@@ -1,4 +1,4 @@
-"""Build deterministic candidate archives from reviewed file lists."""
+"""Build deterministic alpha archives from reviewed file lists."""
 import sys,re,zipfile,hashlib,tempfile
 from pathlib import Path
 import build
@@ -42,8 +42,8 @@ def main():
     if expected!={n:build.digest(d) for n,d in built.items()}: raise ValueError('Distribution changed; re-audit')
     out=Path(sys.argv[2])
     out.mkdir()
-    sums=pack(R,source,'direct-image-agent-skills',out/'direct-image-agent-skills-v0.3-source.zip')
-    sums+=pack(units,built,'skills',out/'direct-image-agent-skills-built-v0.3.zip')
+    sums=pack(R,source,'direct-image-agent-skills',out/'direct-image-agent-skills-v0.3.0-alpha.1-source.zip')
+    sums+=pack(units,built,'skills',out/'direct-image-agent-skills-built-v0.3.0-alpha.1.zip')
     (out/'SHA256SUMS.txt').write_text(sums)
     print(sums)
 if __name__=='__main__': main()

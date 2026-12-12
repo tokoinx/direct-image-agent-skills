@@ -1,6 +1,13 @@
-# Direct Image Agent Skills · v0.3 candidate
+# Direct Image Agent Skills · v0.3.0-alpha.1
 
-Independent, unofficial project for Google Nano Banana 3. No affiliation, sponsorship or endorsement by Google, EvoLink, Live2D Inc., OpenAI or Anthropic. Third-party terms and notices continue to apply. **Publication on hold pending rights review.** [日本語](README_ja.md)
+[日本語](README_ja.md) · [Offline test results](docs/TEST_RESULTS.md) · [Security](SECURITY.md)
+
+Five experimental skills for building scrolling scenes, web avatars, motion posters, product pages and lighting controls. **Unofficial project for Google Nano Banana 3.** No affiliation, sponsorship or endorsement by Google, EvoLink, Live2D Inc., OpenAI or Anthropic. Third-party terms and notices continue to apply.
+
+> [!WARNING]
+> **Experimental alpha. Live Google Cloud image generation and browser interaction have not been verified.** Local tests use synthetic inputs. No production support or commercial performance guarantee.
+>
+> **Paid requests send prompts and complete images, including metadata, to Google.** Even a timeout may incur charges. Keep `NB3_ALLOW_PAID` unset until you approve the inputs, request count and budget. Start with the [offline dry run](GOOGLE_SETUP.md).
 
 Codex or Claude Code → one skill → Python adapter (Node bridge where needed) → Google Cloud global generateContent → gemini-nano-banana-3. No model fallback. Only generation needs Google credentials. Setup downloads use GitHub and package registries.
 
@@ -12,7 +19,7 @@ Codex or Claude Code → one skill → Python adapter (Node bridge where needed)
 | direct-product-images | Editable prices and copy, 12 detail and 10 ad images | 22 HTML pages only |
 | direct-relighting | Toggle lights, adjust position and color, shadows, reflections, rain, fog and demo | Maps, QA and HTML |
 
-Use the [setup and approval guide](GOOGLE_SETUP.md). Never enable paid calls in CI. Prompts and images leave your machine, charges can apply even on timeout. No live generation, browser interaction or complete dependency reinstall was verified. [Test report](docs/TEST_RESULTS.md) · [Security](SECURITY.md).
+A fresh installation of all dependencies remains unverified. Never enable paid calls in CI.
 
 ## Build in a new folder
 

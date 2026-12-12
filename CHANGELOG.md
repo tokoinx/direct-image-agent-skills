@@ -1,4 +1,4 @@
-# v0.3 candidate · 2026-12-13
+# v0.3.0-alpha.1 · 2026-12-13
 
 - Pin the original production repository. Preserve historical credits and verified developer notices.
 - Rename all five units, switch to avatar_pipeline.mjs and replace the default lighting edits and reference text.

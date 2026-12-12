@@ -1,8 +1,15 @@
-# Direct Image Agent Skills v0.3 公開候補
+# Direct Image Agent Skills v0.3.0-alpha.1
 
-Google、EvoLink、Live2D Inc.、OpenAI、Anthropic 各社との提携・認定のない非公式プロジェクトです。第三者の権利表示を保持しています。**権利確認まで公開保留**。[English](README.md)
+[English](README.md) · [検証記録](docs/TEST_RESULTS.md) · [セキュリティ](SECURITY.md)
 
-Codex または Claude Code → Skill → 共通 Python アダプター（必要時は Node.js 経由）→ Google Cloud 公式 API → gemini-nano-banana-3。別の画像モデルへの自動切替はありません。画像生成にはネット接続が必要です。プロンプトと元画像が Google に送られ、タイムアウトでも課金される可能性があります。
+スクロール演出、Web アバター、動画ポスター、商品ページ、照明調整を作る5種類の実験用スキルです。Google、EvoLink、Live2D Inc.、OpenAI、Anthropic 各社との提携・認定のない非公式プロジェクトです。第三者の権利表示を保持しています。
+
+> [!WARNING]
+> **実験版です。Google Cloud での画像生成とブラウザー上での動作は未検証です。** 手元の試験には合成素材を使用しました。商用・本番環境での動作保証はありません。
+>
+> **実生成では料金が発生し、プロンプトと画像全体（メタデータを含む）が Google に送信されます。** タイムアウトでも課金される場合があります。送信内容、回数、予算を承認するまで `NB3_ALLOW_PAID` は設定せず、[通信しない設定確認](GOOGLE_SETUP.md)から始めてください。
+
+Codex または Claude Code → Skill → 共通 Python アダプター（必要時は Node.js 経由）→ Google Cloud 公式 API → gemini-nano-banana-3。別の画像モデルへの自動切替はありません。画像生成にはネット接続が必要です。
 
 | Skill 名 | 目的 | 合成素材で確認した範囲 |
 |---|---|---|

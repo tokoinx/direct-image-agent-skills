@@ -1,6 +1,6 @@
 # Code and media rights · v0.3
 
-Original Direct contributions are licensed under Apache-2.0, limited to rights the publisher can grant. Public distribution is pending a maintainer decision. The root LICENSE includes the complete Apache text. Other works retain their terms.
+Original Direct contributions are licensed under Apache-2.0, limited to rights the publisher can grant. This alpha does not grant rights to third-party media or trademarks. The root LICENSE includes the complete Apache text. Other works retain their terms.
 
 The [pinned developer repository](https://github.com/cheercheung/nano-banana-3-skills-for-production/tree/0f2d641b0188be1c31142d5c596a187621cd23d5/skills) supplies the scripts, reference notes and templates adapted by the builder. Its original LICENSE and NOTICE are in licenses/cheercheung.LICENSE and licenses/cheercheung.NOTICE. Each distributed folder retains the credits for all ports. Historical licenses/LICENSE and licenses/NOTICE identify the earlier EvoLinkAI source, not the terms chosen for Direct.
 
