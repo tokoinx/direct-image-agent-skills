@@ -1,0 +1,13 @@
+Direct Image Agent Skills v0.3 — independent release candidate.
+Source: https://github.com/cheercheung/nano-banana-3-skills-for-production
+Commit 0f2d641b0188be1c31142d5c596a187621cd23d5. See licenses/cheercheung.NOTICE.
+Earlier port based on EvoLinkAI/Awesome-Nano-Banana-3-usecases-library
+195c93a310841ab673252569cbbe9e82cbb13666. Copyright 2024 EvoLink AI (historical root license).
+Skill metadata credits cheercheung (web avatar, product images, relighting and poster adapter),
+Google Gemini and EvoLink (parallax), and maobao-ai (poster renderers).
+Copyright 2026 Google LLC (original nano-banana-parallax skill).
+Copyright (c) 2026 maobao-ai (@maobao_ai). See also original MIT notices in licenses/.
+Direct changes: new names and instructions, Google Cloud adapter, local rendering,
+revised lighting tasks, attribution handling, build checks and private billing ledger.
+Original notices record historical provider changes only. Do not use them as setup instructions.
+No vendor affiliation, sponsorship or endorsement.
